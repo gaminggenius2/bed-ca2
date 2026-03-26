@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Explorers</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/index.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+        <div class="container position-relative">
+
+            <!-- LEFT LINKS -->
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="challenges.html">Challenges</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="reviews.html">Reviews</a>
+                </li>
+            </ul>
+
+            <!-- CENTER TITLE -->
+            <a class="navbar-brand fw-bold position-absolute start-50 translate-middle-x">
+                <span class="text-primary">Cosmic Explorers</span>
+            </a>
+
+            <!-- RIGHT BUTTONS -->
+            <div class="d-flex align-items-center">
+  <a id="loginButton" class="btn btn-outline-secondary me-2" href="login.html">Login</a>
+  <a id="registerButton" class="btn btn-outline-secondary me-2" href="register.html">Register</a>
+  <a id="profileButton" class="btn btn-outline-secondary me-2 d-none" href="profile.html">Profile</a>
+  <button id="logoutButton" class="btn btn-danger d-none">Logout</button>
+</div>
+
+
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <h1 class="mb-4 text-center">Explore New Worlds 🌌</h1>
+
+        <div class="row">
+
+            <!-- Planet 1 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 bg-black text-white border-secondary">
+                    <img src="images/Earth.webp" class="card-img-top" alt="Earth">
+                    <div class="card-body d-flex flex-column">
+
+                        <h5 class="card-title text-center">Earth</h5>
+
+                        <ul class="card-text ">
+                            <li>Difficulty: Beginner</li>
+                            <li>Theme: Home Planet</li>
+                            <li>Description: The start of your journey</li>
+                            <li>Cost: 100 Points</li>
+                        </ul>
+<br>
+                        <button class="btn btn-primary" onclick="buyPlanet('Earth', 100)">
+                            Unlock Earth (100 pts)
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Planet 2 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 bg-black text-white border-secondary">
+                    <img src="images/Mars.png" class="card-img-top" alt="Mars">
+                    <div class="card-body d-flex flex-column">
+
+                        <h5 class="card-title text-center">Mars</h5>
+
+                        <ul class="card-text">
+                            <li>Difficulty: Intermediate</li>
+                            <li>Theme: Endurance & Focus</li>
+                            <li>Description: A New world to explore</li>
+                            <li>Cost: 300 Points</li>
+                        </ul>
+<br>
+                        <button class="btn btn-primary " onclick="buyPlanet('Mars', 300)">
+                            Unlock Mars (300 pts)
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Planet 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 bg-black text-white border-secondary">
+                    <img src="images/Jupiter.png" class="card-img-top" alt="Jupiter">
+                    <div class="card-body d-flex flex-column">
+
+                        <h5 class="card-title text-center">Jupiter</h5>
+
+                        <ul class="card-text">
+                            <li>Difficulty: Advanced</li>
+                            <li>Theme: Mastery</li>
+                            <li>Description: Only for the toughest explorers to conquer</li>
+                            <li>Cost: 500 Points</li>
+                        </ul>
+    <button class="btn btn-primary " onclick="buyPlanet('Jupiter', 300)">
+                            Unlock Jupiter (500 pts)
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+       <script src="js/fetchmethod.js"></script>
+<script src="js/navbar.js"></script>
+<script src="js/index.js"></script>
+</body>
+
+</html>

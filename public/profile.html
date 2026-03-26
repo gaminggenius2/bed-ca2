@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile | Cosmic Explorers</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  
+  <!-- Bootstrap Icons for badges -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <!-- Google Fonts for better typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+    <div class="container position-relative">
+
+      <!-- Toggler (mobile) -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- LEFT LINKS -->
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="challenges.html">Challenges</a></li>
+        <li class="nav-item"><a class="nav-link" href="reviews.html">Reviews</a></li>
+      </ul>
+
+      <!-- CENTER TITLE -->
+      <a class="navbar-brand fw-bold position-absolute start-50 translate-middle-x d-none d-lg-block">
+        <span class="text-primary">Cosmic Explorers</span>
+      </a>
+
+      <!-- RIGHT BUTTONS -->
+      <div class="d-flex align-items-center">
+        <a id="loginButton" class="btn btn-outline-secondary me-2" href="login.html">Login</a>
+        <a id="registerButton" class="btn btn-outline-secondary me-2" href="register.html">Register</a>
+        <a id="profileButton" class="btn btn-outline-primary me-2 d-none active" href="profile.html">Profile</a>
+        <button id="logoutButton" class="btn btn-danger d-none">Logout</button>
+      </div>
+
+    </div>
+  </nav>
+  
+  <!-- Custom CSS -->
+  <link href="css/profile.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container-fluid px-4 py-4">
+    <div class="row g-4">
+      
+      <!-- LEFT COLUMN: User Profile Card -->
+      <div class="col-lg-4">
+        <!-- PROFILE CARD -->
+        <div class="profile-card shadow-lg">
+          <!-- Profile Header with Avatar -->
+          <div class="profile-header mb-4">
+            <div class="profile-avatar mx-auto mb-3">
+              <i class="bi bi-person-circle"></i>
+            </div>
+            <h3 class="profile-name mb-1">
+              <span id="usernameDisplay">Loading...</span>
+            </h3>
+            <p class="profile-rank text-muted mb-0">Cosmic Explorer</p>
+          </div>
+
+          <!-- Profile Stats -->
+          <div class="profile-stats row g-3 mb-4">
+            <div class="col-6">
+              <div class="stat-card">
+                <i class="bi bi-trophy-fill text-warning"></i>
+                <div class="stat-value" id="pointsDisplay">0</div>
+                <div class="stat-label">Points</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="stat-card">
+                <i class="bi bi-globe2 text-info"></i>
+                <div class="stat-value" id="planetsCount">0</div>
+                <div class="stat-label">Planets</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="stat-card">
+                <i class="bi bi-check2-circle text-success"></i>
+                <div class="stat-value" id="challengesCompleted">0</div>
+                <div class="stat-label">Challenges</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="stat-card">
+                <i class="bi bi-award-fill text-danger"></i>
+                <div class="stat-value" id="badgesCount">0</div>
+                <div class="stat-label">Badges</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Profile Details -->
+          <div class="profile-details">
+            <div class="detail-item">
+              <i class="bi bi-hash"></i>
+              <span class="detail-label">ID:</span>
+              <span class="detail-value" id="userIdDisplay">0</span>
+            </div>
+            <div class="detail-item">
+              <i class="bi bi-person"></i>
+              <span class="detail-label">Username:</span>
+              <span class="detail-value" id="usernameDisplay2">Loading...</span>
+            </div>
+            <div class="detail-item">
+              <i class="bi bi-envelope"></i>
+              <span class="detail-label">Email:</span>
+              <span class="detail-value" id="emailDisplay">user@example.com</span>
+            </div>
+          </div>
+
+          <!-- Logout Button -->
+          <button class="btn btn-danger w-100 mt-4" id="logoutBtn">
+            <i class="bi bi-box-arrow-right me-2"></i>Logout
+          </button>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: Badges, Planets, and Leaderboard -->
+      <div class="col-lg-8">
+        
+        <!-- BADGES SECTION -->
+        <div class="content-card shadow-lg mb-4">
+          <div class="card-header-custom">
+            <h4><i class="bi bi-award me-2"></i>Your Badges</h4>
+            <p class="text-muted mb-0">Collect badges by completing challenges</p>
+          </div>
+          <div class="card-body">
+            <div class="badges-grid" id="badgesContainer">
+              <!-- Badges will be loaded here dynamically -->
+              <div class="text-center text-muted py-4">
+                <i class="bi bi-award fs-1 opacity-25"></i>
+                <p>Loading badges...</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- OWNED PLANETS SECTION -->
+        <div class="content-card shadow-lg mb-4">
+          <div class="card-header-custom">
+            <h4><i class="bi bi-globe2 me-2"></i>Your Planets</h4>
+            <p class="text-muted mb-0">Unlock planets by completing challenges</p>
+          </div>
+          <div class="card-body">
+            <div class="planets-grid" id="ownedPlanets">
+              <!-- Planets will be loaded here dynamically -->
+              <div class="text-center text-muted py-4">
+                <i class="bi bi-globe fs-1 opacity-25"></i>
+                <p>Loading planets...</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- LEADERBOARD SECTION -->
+        <div class="content-card shadow-lg">
+          <div class="card-header-custom">
+            <h4><i class="bi bi-bar-chart-fill me-2"></i>Global Leaderboard</h4>
+            <p class="text-muted mb-0">Top explorers ranked by points</p>
+          </div>
+          <div class="card-body">
+            <div class="leaderboard-container">
+              <table class="table table-dark table-hover leaderboard-table">
+                <thead>
+                  <tr>
+                    <th width="80">Rank</th>
+                    <th>Username</th>
+                    <th width="120" class="text-end">Points</th>
+                  </tr>
+                </thead>
+                <tbody id="leaderboardBody">
+                  <!-- Leaderboard entries will be loaded here -->
+                  <tr>
+                    <td colspan="3" class="text-center text-muted py-4">
+                      Loading leaderboard...
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom Scripts -->
+  <script src="js/navbar.js"></script>
+  <script src="js/fetchmethod.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

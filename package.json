@@ -1,0 +1,35 @@
+{
+  "name": "bed-ca2-gaminggenius2",
+  "version": "1.0.0",
+  "description": "You are required to build your folder structures for your project.",
+  "main": "index.js",
+  "scripts": {
+     "test": "npm run init_tables && jest --forceExit",
+
+    "start": "nodemon index.js",
+    "dev": "nodemon index.js",
+    "init_tables": "node ./src/configs/initTables.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ST0503-BED/bed-ca2-gaminggenius2.git"
+  },
+  "keywords": [
+    "BED",
+    "CA2"
+  ],
+  "author": "Jingjie",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ST0503-BED/bed-ca2-gaminggenius2/issues"
+  },
+  "homepage": "https://github.com/ST0503-BED/bed-ca2-gaminggenius2#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.16.2",
+    "nodemon": "^3.1.11"
+  }
+}

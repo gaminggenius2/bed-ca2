@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Cosmic Explorers</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Custom CSS -->
+  <link href="css/login&register.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+    <div class="container position-relative">
+
+      <!-- LEFT LINKS -->
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="challenges.html">Challenges</a></li>
+        <li class="nav-item"><a class="nav-link" href="reviews.hml">Reviews</a></li>
+      </ul>
+
+      <!-- CENTER TITLE -->
+      <a class="navbar-brand fw-bold position-absolute start-50 translate-middle-x">
+        <span class="text-primary">Cosmic Explorers</span>
+      </a>
+
+      <!-- RIGHT BUTTONS -->
+         <div class="d-flex align-items-center">
+  <a id="loginButton" class="btn btn-outline-secondary me-2" href="login.html">Login</a>
+  <a id="registerButton" class="btn btn-outline-secondary me-2 active" href="register.html">Register</a>
+  <a id="profileButton" class="btn btn-outline-secondary me-2 d-none" href="profile.html">Profile</a>
+  <button id="logoutButton" class="btn btn-danger d-none">Logout</button>
+</div>
+    </div>
+  </nav>
+<br>
+  <!-- FORM -->
+
+      <div class="container d-flex align-items-center justify-content-center" >
+    <div class="card shadow-sm p-4 w-50 bg-black text-white">
+
+      <h3 class="text-center mb-4">Create Account</h3>
+
+      <form id="registerForm">
+
+        <!-- Username -->
+        <div class="mb-3">
+          <label for="username" class="form-label">Username</label>
+          <input
+            type="text"
+            class="form-control"
+            id="username"
+            placeholder="Enter username"
+            required
+          >
+        </div>
+
+        <!-- Email -->
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input
+            type="email"
+            class="form-control"
+            id="email"
+            placeholder="Enter email"
+            required
+          >
+        </div>
+
+        <!-- Password -->
+        <div class="mb-3">
+          <label for="password" class="form-label">Password</label>
+          <input
+            type="password"
+            class="form-control"
+            id="password"
+            placeholder="Enter password"
+            required
+          >
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="mb-3">
+          <label for="confirmPassword" class="form-label">Confirm Password</label>
+          <input
+            type="password"
+            class="form-control"
+            id="confirmPassword"
+            placeholder="Confirm password"
+            required
+          >
+        </div>
+<br>
+  <div class="card-footer text-center text-white">
+                        <p class="mb-0">Already have an account? <a href="login.html" class="text-primary">Login here</a></p>
+                    </div>
+        <!-- Submit -->
+        <div class="d-grid">
+          <button type="submit" class="btn btn-primary">
+            Register
+          </button>
+        </div>
+
+      </form>
+
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Page JS -->
+   <script src="js/fetchmethod.js"></script>
+   <script src="js/navbar.js"></script>
+  <script src="js/register.js"></script>
+
+</body>
+</html>

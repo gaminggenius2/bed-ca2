@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #0f0f0f, #1a1a1a);
+  color: white;
+  min-height: 100vh;
+  background-image: url("../images/interstellar.png");
+}
+.nav-links li {
+  cursor: pointer;
+}
+
+
+
+.register-btn {
+  background-color: #007bff;
+}
+
+  
+    .form-card {
+      width: 100%;
+      max-width: 400px;
+      padding: 2rem;
+      border-radius: 12px;
+    }
+        .form-card {
+      width: 100%;
+      max-width: 400px;
+      padding: 2rem;
+      border-radius: 12px;
+    }

@@ -1,0 +1,68 @@
+/* challenges.css */
+body{
+    background-image: url("../images/interstellar.png");
+}
+
+
+/* Card styling */
+.card {
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s, box-shadow 0.2s;
+    background-color: #0d1117; /* dark background */
+    color: #ffffff; /* text color */
+}
+
+/* Hover effect for cards */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Card body spacing */
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Description paragraph inside card */
+.card-body p {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Complete button styling */
+.btn-complete {
+    align-self: flex-end;
+}
+
+/* Add challenge button */
+#addChallengeBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0d6efd; /* Bootstrap primary */
+    color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: transform 0.2s;
+}
+
+#addChallengeBtn:hover {
+    transform: scale(1.1);
+    background-color: #0b5ed7;
+}
+
+
+h3 {
+    color: #ffffff;        /* white text */
+    text-align: center;     /* center horizontally */
+    margin-bottom: 30px;    /* optional: space below the heading */
+}
